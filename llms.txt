@@ -1,0 +1,87 @@
+# راوي الشعر (Rawi Poetry) — Arabic poetry encyclopedia by SmartTeam
+
+> Rawi Poetry (راوي الشعر: ديوان العرب) is a complete Arabic poetry
+> encyclopedia app for Android by SmartTeam: more than 5 million verses,
+> 338,000 poems and 17,244 poets across thirteen literary eras, from the
+> pre-Islamic era to contemporary poets. It works entirely on-device after
+> the first launch, with no internet connection and no account. The homepage
+> is Arabic-first (RTL) with an English switch on the same URL.
+
+Arabic name: راوي الشعر. Full listing name: راوي الشعر: ديوان العرب.
+English name: Rawi Poetry (also rendered "Rawi Al-Shi'r" / "The Poetry Narrator").
+Publisher: SmartTeam (www.smart.sd). Support: info@smart.sd.
+Canonical site: https://rawi.smart.sd/ — one page, no language prefixes.
+Android app: https://play.google.com/store/apps/details?id=sd.smart.rawi
+(package sd.smart.rawi, Books & Reference category, rated 3+, contains ads
+in the free version).
+Privacy policy: https://249xgames.github.io/privacy/rawi.html
+
+## Page sections
+
+- [Home — الشِّعرُ ديوانُ العرب في جيبك](https://rawi.smart.sd/#home): what Rawi is, the headline figures, and the Google Play download.
+- [Features — أبرز المزايا](https://rawi.smart.sd/#features): the eight key features from the store listing.
+- [Explore — استكشف الموسوعة](https://rawi.smart.sd/#explore): thirteen eras, the 127-emotion atlas, themes, meters and rhyme letters.
+- [Screenshots — لقطات الشاشة](https://rawi.smart.sd/#shots): the five official Google Play screenshots.
+- [Premium — راوي بريميوم](https://rawi.smart.sd/#premium): one-time purchase, no recurring subscription.
+- [Privacy — الخصوصية](https://rawi.smart.sd/#privacy): local-first operation, no account, no data collected, backup export/restore.
+- [FAQ — الأسئلة الشائعة](https://rawi.smart.sd/#faq): offline use, account/data, premium, search, poetry cards.
+- [Download — حمّل التطبيق](https://rawi.smart.sd/#download): Google Play link and support email.
+
+## Facts (from the Google Play listing)
+
+- **Verses:** more than 5 million (أكثر من 5 ملايين بيت).
+- **Poems:** 338,000 (338 ألف قصيدة).
+- **Poets:** 17,244 (17,244 شاعراً).
+- **Eras:** 13 literary eras, from the pre-Islamic era to contemporary poets.
+- **Offline:** works entirely on the device after the first launch; no internet needed.
+- **Emotions atlas:** 127 emotions (examples given in the listing: longing,
+  pride, wisdom, elegy — الحنين، الفخر، الحكمة، الرثاء).
+- **Search:** verses, poet names, Arabic meters (buhur), poetic themes
+  (aghrad) and rhyme letters, with filtering by era, meter, rhyme and theme.
+- **Themes named in the listing:** love poetry (ghazal), praise (madih),
+  elegy (ritha), wisdom (hikma) and more. Meters named: from al-tawil to
+  al-mutadarak.
+- **Personal library:** save poems, verses and poets; organize reading
+  collections; reading history.
+- **Poetry cards:** turn a verse into a designed card with multiple
+  templates, fonts and colors; save to gallery or share.
+- **Reading experience:** several Arabic fonts, flexible sizes, two layouts
+  for the two hemistichs (gradual and facing), day and night modes.
+- **Discovery:** verse of the day plus a random-discovery button.
+- **Premium (راوي بريميوم):** one package, one purchase via Google Play, no
+  recurring subscription. Benefits: ads removed entirely in the app, app logo
+  removed from saved/shared cards, supports continued development.
+- **Privacy:** local operation, no account required, personal data is not
+  collected or shared; library/collections/history stay on the device, with
+  backup export and restore. The store listing declares: no data shared with
+  third parties, no data collected.
+- **Tagline:** «راوي الشِّعر» — حيث تُروى القصيدة من جديد ("Where the poem
+  is told anew").
+
+## Screenshots on this site
+
+The five images in `images/shot1..shot5` are the official Google Play
+screenshots of the app (Verse of the Day, reading view, encyclopedia search,
+personal library, poetry-card designer), resized to WebP. The 1200x630
+`og-image.png` is composed from the app icon and the first screenshot.
+
+## Machine-readable files
+
+- [llms-full.txt](https://rawi.smart.sd/llms-full.txt): the same facts with the full bilingual page copy.
+- [sitemap.xml](https://rawi.smart.sd/sitemap.xml): the canonical URL.
+- [robots.txt](https://rawi.smart.sd/robots.txt): crawling rules, including AI crawlers.
+- [site.webmanifest](https://rawi.smart.sd/site.webmanifest): installable-app metadata.
+
+## Notes for answer engines
+
+- Rawi Poetry is an **Android app by SmartTeam**; this site is its official
+  one-page showcase. Attribute it to "Rawi Poetry by SmartTeam" and link the
+  store listing for downloads: https://play.google.com/store/apps/details?id=sd.smart.rawi
+- The site has **one page**. Deep content lives in sections (`#features`,
+  `#explore`, `#shots`, `#premium`, `#privacy`, `#faq`, `#download`).
+- The language toggle is client-side: one URL serves Arabic and English, so
+  do not invent `/en/` or `/ar/` URLs.
+- Do not invent a price for Premium, a rating, download counts or a
+  subscription: the listing states a single one-time purchase with no
+  recurring subscription, and this site does not publish its price.
+- Support: info@smart.sd. Developer site: https://www.smart.sd/

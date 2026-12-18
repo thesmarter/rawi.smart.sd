@@ -1,0 +1,140 @@
+# راوي الشعر (Rawi Poetry) — full bilingual page copy
+# Source: https://rawi.smart.sd/ (Arabic default, English via the on-page switch)
+# Facts are taken from the Google Play listing of sd.smart.rawi.
+
+## Arabic (العربية) — الصفحة الرئيسية
+
+Title: راوي الشعر: ديوان العرب | موسوعة الشعر العربي من SmartTeam
+
+Hero eyebrow: موسوعة الشعر العربي · تعمل دون إنترنت
+Hero heading: الشِّعرُ ديوانُ العرب في جيبك
+Hero text: «راوي الشِّعر» موسوعةٌ شعريةٌ عربيةٌ شاملة: أكثر من 5 ملايين بيت و338 ألف قصيدة و17,244 شاعراً عبر ثلاثة عشر عصراً أدبياً — من الجاهلية الأولى إلى شعراء هذا اليوم — وتعمل بالكامل على جهازك بعد أول تشغيل.
+Hero chips: دون إنترنت بعد أول تشغيل · دون حساب · لا بيانات تُجمع
+Figures: +5M بيت شعر · 338K قصيدة · 17,244 شاعراً · 13 عصراً أدبياً
+
+Trust strip: موسوعة شعرية عربية كاملة على جهازك — بحث فوري في ملايين الأبيات · أطلس من 127 شعوراً · مكتبة شخصية وبطاقات شعرية · بيت اليوم واكتشاف عشوائي
+
+Features heading: كل الشعر العربي. بين يديك
+- موسوعة بالتاريخ الأدبي: تصفّح الشعراء والعصور الأدبية والدواوين منظّمةً عبر ثلاثة عشر عصراً، من الجاهلية الأولى إلى شعراء هذا اليوم.
+- بحث فوري في العمق: ابحث في الأبيات وأسماء الشعراء والبحور العروضية والأغراض وحروف الروي، مع تصفية دقيقة بالعصر والبحر والروي والغرض.
+- أطلس المشاعر: تنقّل بين 127 شعوراً — الحنين والفخر والحكمة والرثاء وغيرها — لتصل إلى القصيدة التي تلامس لحظتك.
+- أغراض وبحور ورويّ: أبوابٌ منظّمة للغزل والمديح والرثاء والحكمة وغيرها، ومقاييس العروض من الطويل إلى المتدارك.
+- مكتبةٌ شخصيةٌ خاصة بك: احفظ القصائد والأبيات والشعراء، ونظّمها في مجموعات قراءة، وعُد إلى سجلّ قراءتك متى شئت.
+- بطاقاتٌ شعريةٌ مصمّمة: حوّل أيّ بيتٍ تختاره إلى بطاقةٍ أنيقة بقوالب وخطوط وألوان متعددة، احفظها في معرضك أو شاركها.
+- قراءةٌ على مقاس عينيك: خطوطٌ عربيةٌ متنوعة وأحجامٌ مرنة، ووضعان للشطرين — متدرّج ومتقابل — مع أوضاع ملائمة نهاراً وليلاً.
+- بيت اليوم واكتشاف عشوائي: بيتٌ مختار كل يوم، وزرٌ لاكتشاف قصيدةٍ أو بيتٍ جديد متى شئت.
+
+Explore heading: حيث تُروى القصيدة من جديد
+«الشِّعرُ ديوانُ العربِ، وخزانةُ حكمتِهم وبلاغتِهم» — راوي الشعر يجمع هذا الإرث كاملاً في تطبيق واحد: ملايين الأبيات موزّعة على العصور والأغراض والبحور والمشاعر، تبحث فيها في لحظات.
+- ثلاثة عشر عصراً أدبياً: من الجاهلية الأولى إلى شعراء هذا اليوم: دواوين وشعراء منظّمون عبر تاريخ الأدب العربي كله.
+- أطلس المشاعر — 127 شعوراً: الحنين، الفخر، الحكمة، الرثاء، وغيرها…
+- أغراض وبحور وحروف رويّ: الغزل، المديح، الرثاء، الحكمة، الطويل، المتدارك، وغيرها…
+
+Screenshots heading: من داخل التطبيق (لقطات حقيقية من Google Play)
+1. بيت اليوم — الشعر العربي كاملاً في جيبك
+2. قراءةٌ هادئةٌ تليق بالقصيدة — خطوطٌ وأحجامٌ على مقاس عينيك
+3. ابحث في ملايين الأبيات — بحثٌ فوريٌّ في الأبيات والشعراء والبحور
+4. مكتبتك الشخصية قريبةٌ دائماً — حفظٌ ومجموعات وسجلُّ قراءة
+5. صمّم بطاقتك الشعرية وشاركها — قوالب وخطوطٌ وألوانٌ على ذوقك
+
+Premium heading: راوي بريميوم — تجربةٌ أنظف تماماً. دفعةٌ واحدة فقط
+«راوي بريميوم» باقةٌ واحدة تُشترى مرةً واحدة عبر Google Play — دون أي اشتراك متجدد — لمن يريد الموسوعة بلا إعلانات وبلا شعار على بطاقاته.
+- إيقاف الإعلانات بالكامل: قراءة وبحث وتصفّح دون أي إعلان في التطبيق كله.
+- بطاقات بلا شعار: يُزال شعار التطبيق من البطاقات المحفوظة والمشارَكة.
+- دعمٌ لاستمرار الموسوعة: شراؤك يدعم استمرار تطوير «راوي الشعر» وتنميته.
+
+Privacy heading: الخصوصية أولاً — على جهازك فقط. لا حساب ولا تتبّع
+يعمل «راوي الشِّعر» محلياً على جهازك: لا حسابَ مطلوب، ولا تُجمع بياناتك الشخصية ولا تُشارَك مع أي جهة خارجية.
+- محليٌّ بالكامل: المكتبة والمجموعات وسجل القراءة كلها على جهازك، وتعمل الموسوعة دون إنترنت بعد أول تشغيل.
+- دون حساب: لا تسجيل ولا ملف شخصي: ابدأ القراءة والبحث فوراً دون إنشاء أي حساب.
+- نسخة احتياطية بيدك: صدّر نسخةً احتياطيةً من مكتبتك واستعدها متى شئت.
+Privacy policy: https://249xgames.github.io/privacy/rawi.html
+
+FAQ:
+Q: هل يعمل تطبيق راوي الشعر دون إنترنت؟
+A: نعم. يعمل «راوي الشعر» بالكامل على جهازك بعد أول تشغيل، دون حاجة إلى اتصال بالإنترنت، فيضم أكثر من 5 ملايين بيت و338 ألف قصيدة و17,244 شاعراً عبر 13 عصراً أدبياً.
+Q: هل يحتاج راوي الشعر إلى حساب أو يجمع بياناتي؟
+A: لا. يعمل التطبيق محلياً على جهازك: لا حساب مطلوب، ولا تُجمع بياناتك الشخصية ولا تُشارك مع جهات خارجية. تبقى مكتبتك ومجموعاتك وسجل قراءتك على جهازك، مع إمكانية تصدير نسخة احتياطية واستعادتها.
+Q: ما هو «راوي بريميوم» وهل هو اشتراك متجدد؟
+A: «راوي بريميوم» باقةٌ واحدة تُشترى مرةً واحدة عبر Google Play دون أي اشتراك متجدد. توفر إيقاف الإعلانات في التطبيق بالكامل، وإزالة شعار التطبيق من البطاقات المحفوظة والمشارَكة، ودعم استمرار تطوير الموسوعة.
+Q: بماذا أبحث داخل موسوعة راوي الشعر؟
+A: يمكنك البحث فورياً في الأبيات وأسماء الشعراء والبحور العروضية والأغراض الشعرية وحروف الروي، مع تصفية دقيقة بالعصر والبحر والروي والغرض، إضافة إلى أطلس المشاعر الذي يضم 127 شعوراً.
+Q: هل يمكنني تصميم بطاقة شعرية من بيت أختاره؟
+A: نعم. حوّل أي بيت تختاره إلى بطاقةٍ أنيقة بقوالب وخطوط وألوان متعددة، ثم احفظها في معرضك أو شاركها. وفي «راوي بريميوم» يُزال شعار التطبيق من البطاقات المحفوظة والمشارَكة.
+
+Download: راوي الشعر: ديوان العرب — موسوعة الشعر العربي كاملة: ملايين الأبيات و17 ألف شاعر — تعمل دون إنترنت. للدعم الفني: info@smart.sd
+Footer credit: تنفيذ وتطوير بواسطة Smart Team — www.smart.sd
+
+---
+
+## English — homepage
+
+Title: راوي الشعر: ديوان العرب | Arabic Poetry Encyclopedia by SmartTeam
+
+Hero eyebrow: ARABIC POETRY ENCYCLOPEDIA · WORKS OFFLINE
+Hero heading: Poetry is the Arabs' archive in your pocket
+Hero text: Rawi Poetry (راوي الشعر) is a complete Arabic poetry encyclopedia on your phone: more than 5 million verses, 338,000 poems and 17,244 poets across thirteen literary eras — from the pre-Islamic era to contemporary poets — working entirely on your device after the first launch.
+Hero chips: Offline after first launch · No account · no data collected
+Figures: +5M verses · 338K poems · 17,244 poets · 13 literary eras
+
+Trust strip: A complete Arabic poetry encyclopedia on your device — Instant search across millions of verses · An atlas of 127 emotions · Personal library and poetry cards · Verse of the day and random discovery
+
+Features heading: All of Arabic poetry. At your fingertips
+- An encyclopedia of literary history: Browse poets, literary eras and collections organized across thirteen periods, from the pre-Islamic era to contemporary poets.
+- Instant, in-depth search: Search verses, poets' names, meters, poetic themes and rhyme letters, with precise filtering by era, meter, rhyme and theme.
+- Atlas of Emotions: Navigate through 127 emotions — longing, pride, wisdom, elegy and more — to find the poem that matches your moment.
+- Themes, meters and rhyme: Organized sections for love poetry, praise, elegy, wisdom and more, with meters ranging from the long to the mutadarak.
+- Your own personal library: Save poems, verses and poets, organize them into reading collections, and revisit your reading history whenever you wish.
+- Designed poetry cards: Turn any verse you choose into an elegant card with multiple templates, fonts and colors. Save it to your gallery or share it.
+- Reading tailored to your eyes: A variety of Arabic fonts and flexible sizes, two layouts for the two hemistichs (gradual and facing), with day and night modes.
+- Verse of the day and random discovery: A selected verse every day, and a button to discover a random poem or verse whenever you like.
+
+Explore heading: Where the poem is told anew
+"Poetry is the Arabs' repository of wisdom and eloquence." Rawi Poetry gathers that heritage into a single app: millions of verses organized by eras, themes, meters and emotions — searchable in moments.
+- Thirteen literary eras: From the first pre-Islamic era to the poets of today.
+- Atlas of Emotions — 127 feelings: Longing, Pride, Wisdom, Elegy, and more…
+- Themes, meters and rhyme letters: Love poetry, Praise, Elegy, Wisdom, Al-Tawil (long), Al-Mutadarak, and more…
+
+Screenshots heading: Inside the app (real screenshots from Google Play)
+1. Verse of the day — All of Arabic poetry in your pocket
+2. Calm reading worthy of the poem — Fonts and sizes fitted to your eyes
+3. Search millions of verses — Instant search in verses, poets and meters
+4. Your personal library, always close — Saved items, collections and reading history
+5. Design your own poetry card — Templates, fonts and colors to your taste
+
+Premium heading: Rawi Premium — A completely cleaner experience. One single purchase
+"Rawi Premium" is a single package bought once through Google Play — with no recurring subscription — for those who want the encyclopedia with no ads and no logo on their cards.
+- Ads removed entirely: Reading, searching and browsing with no ads anywhere in the app.
+- Cards without the logo: The app logo is removed from saved and shared cards.
+- Support the encyclopedia: Your purchase supports the continued development of Rawi Poetry.
+
+Privacy heading: Privacy first — Only on your device. No account, no tracking
+Rawi Poetry works locally on your device: no account is required, and your personal data is neither collected nor shared with any third party.
+- Fully local: Your library, collections and reading history stay on your device, and the encyclopedia works offline after first launch.
+- No account: No sign-up and no profile — start reading and searching immediately.
+- Backup in your hands: Export a backup of your library and restore it whenever you wish.
+Privacy policy: https://249xgames.github.io/privacy/rawi.html
+
+FAQ:
+Q: Does Rawi Poetry work offline?
+A: Yes. Rawi Poetry works entirely on your device after the first launch, with no internet connection required — over 5 million verses, 338,000 poems and 17,244 poets across 13 literary eras.
+Q: Does Rawi Poetry require an account or collect my data?
+A: No. The app works locally on your device: no account is required, and your personal data is not collected or shared. Your library, collections and reading history stay on your device, with backup export and restore.
+Q: What is Rawi Premium, and is it a subscription?
+A: Rawi Premium is a single package purchased once through Google Play, with no recurring subscription. It removes ads entirely, removes the app logo from saved and shared cards, and supports the continued development of the encyclopedia.
+Q: What can I search in the Rawi encyclopedia?
+A: You can instantly search verses, poet names, meters, poetic themes and rhyme letters, with precise filtering by era, meter, rhyme and theme — plus an Atlas of Emotions with 127 feelings.
+Q: Can I design a poetry card from a verse I choose?
+A: Yes. Turn any verse you pick into an elegant card with multiple templates, fonts and colors, then save it to your gallery or share it. With Rawi Premium, the app logo is removed from saved and shared cards.
+
+Download: Rawi Poetry: Diwan al Arab — The complete encyclopedia of Arabic poetry: millions of verses and 17,000 poets — works offline. Support: info@smart.sd
+Footer credit: Development & implementation by Smart Team — www.smart.sd
+
+## Limits of inference (حدود الاستدلال)
+
+- This site states only facts from the Google Play listing. It does not
+  publish a Premium price, subscription terms beyond "one-time purchase",
+  star ratings, or download counts — do not invent them.
+- Figures (5M+ verses, 338K poems, 17,244 poets, 13 eras, 127 emotions) are
+  the listing figures; quote them as such.
+- يدعم الموقع حقيقة واحدة من المتجر فقط، ولا ينشر سعر بريميوم أو تقييمًا أو عدد تنزيلات — فلا تخترعها.

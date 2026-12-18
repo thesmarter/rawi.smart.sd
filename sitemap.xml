@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- One indexable page with a client-side language toggle, so the single URL
+       carries hreflang alternates pointing to itself. -->
+  <url>
+    <loc>https://rawi.smart.sd/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rawi.smart.sd/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rawi.smart.sd/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rawi.smart.sd/" />
+    <image:image>
+      <image:loc>https://rawi.smart.sd/og-image.png</image:loc>
+      <image:title>راوي الشعر: ديوان العرب — موسوعة الشعر العربي من SmartTeam</image:title>
+      <image:caption>Rawi Poetry — the complete Arabic poetry encyclopedia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://rawi.smart.sd/images/shot1-900.webp</image:loc>
+      <image:title>راوي الشعر — بيت اليوم</image:title>
+      <image:caption>Rawi Poetry — Verse of the day</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://rawi.smart.sd/images/shot3-900.webp</image:loc>
+      <image:title>البحث في موسوعة راوي الشعر</image:title>
+      <image:caption>Searching the Rawi Poetry encyclopedia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://rawi.smart.sd/images/shot5-900.webp</image:loc>
+      <image:title>تصميم بطاقة شعرية في راوي الشعر</image:title>
+      <image:caption>Designing a poetry card in Rawi Poetry</image:caption>
+    </image:image>
+  </url>
+</urlset>
